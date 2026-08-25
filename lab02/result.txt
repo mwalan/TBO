@@ -1,0 +1,12 @@
+Altura da BST: 3
+
+Rec Pre-order:   F B A D C E G I H 
+Iter Pre-order:  F B A D C E G I H 
+
+Rec In-order:    A B C D E F G H I 
+Iter In-order:   A B C D E F G H I 
+
+Rec Post-order:  A C E D B H I G F 
+Iter Post-order: A C E D B H I G F 
+
+Iter Level-order:F B G A D I C E H
