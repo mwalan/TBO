@@ -9,7 +9,7 @@ int main(void) {
     BST *t = bst_create();
 
     // CASO DE TESTE
-    char sequence[] = {'F', 'B', 'G', 'A', 'D', 'I', 'C', 'E', 'H'};
+    char sequence[] = {'F', 'B', 'G', 'A', 'D', 'I', 'C', 'E', 'H', 'Z', 'V', 'K'};
     int n = sizeof(sequence) / sizeof(sequence[0]);
 
     for (int i = 0; i < n; i++) {
